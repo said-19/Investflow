@@ -1,0 +1,128 @@
+Failed to start server: Error
+    at Query.run (C:\Users\MSI\Documents\projet 5eme\investflow-backend\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\MSI\Documents\projet 5eme\investflow-backend\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.dropTable (C:\Users\MSI\Documents\projet 5eme\investflow-backend\node_modules\sequelize\lib\dialects\abstract\query-interface.js:111:5)
+    at async TradingSignal.drop (C:\Users\MSI\Documents\projet 5eme\investflow-backend\node_modules\sequelize\lib\model.js:1007:12)
+    at async Sequelize.drop (C:\Users\MSI\Documents\projet 5eme\investflow-backend\node_modules\sequelize\lib\sequelize.js:429:9)
+    at async Sequelize.sync (C:\Users\MSI\Documents\projet 5eme\investflow-backend\node_modules\sequelize\lib\sequelize.js:366:7)
+    at async bootstrap (C:\Users\MSI\Documents\projet 5eme\investflow-backend\server.js:94:5)
+Failed to start server: Error
+    at Query.run (C:\Users\MSI\Documents\projet 5eme\investflow-backend\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\MSI\Documents\projet 5eme\investflow-backend\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.dropTable (C:\Users\MSI\Documents\projet 5eme\investflow-backend\node_modules\sequelize\lib\dialects\abstract\query-interface.js:111:5)
+    at async TradingSignal.drop (C:\Users\MSI\Documents\projet 5eme\investflow-backend\node_modules\sequelize\lib\model.js:1007:12)
+    at async Sequelize.drop (C:\Users\MSI\Documents\projet 5eme\investflow-backend\node_modules\sequelize\lib\sequelize.js:429:9)
+    at async Sequelize.sync (C:\Users\MSI\Documents\projet 5eme\investflow-backend\node_modules\sequelize\lib\sequelize.js:366:7)
+    at async bootstrap (C:\Users\MSI\Documents\projet 5eme\investflow-backend\server.js:94:5)
+Failed to start server: Error
+    at Query.run (C:\Users\MSI\Documents\projet 5eme\investflow-backend\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\MSI\Documents\projet 5eme\investflow-backend\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async bootstrap (C:\Users\MSI\Documents\projet 5eme\investflow-backend\server.js:94:5)
+Failed to start server: Error
+    at Query.run (C:\Users\MSI\Documents\projet 5eme\investflow-backend\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\MSI\Documents\projet 5eme\investflow-backend\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async bootstrap (C:\Users\MSI\Documents\projet 5eme\investflow-backend\server.js:94:5)
+Failed to start server: Error
+    at Query.run (C:\Users\MSI\Documents\projet 5eme\investflow-backend\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\MSI\Documents\projet 5eme\investflow-backend\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async bootstrap (C:\Users\MSI\Documents\projet 5eme\investflow-backend\server.js:94:5)
+Failed to start server: Error
+    at Query.run (C:\Users\MSI\Documents\projet 5eme\investflow-backend\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\MSI\Documents\projet 5eme\investflow-backend\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async bootstrap (C:\Users\MSI\Documents\projet 5eme\investflow-backend\server.js:94:5)
+Failed to start server: C:\Users\MSI\Documents\projet 5eme\investflow-backend\middleware\authMiddleware.js:31
+        console.error('Erreur lors de la récupération de l'utilisateur:', err);
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+SyntaxError: missing ) after argument list
+    at wrapSafe (node:internal/modules/cjs/loader:1486:18)
+    at Module._compile (node:internal/modules/cjs/loader:1528:20)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Module.require (node:internal/modules/cjs/loader:1311:12)
+    at require (node:internal/modules/helpers:136:16)
+    at Object.<anonymous> (C:\Users\MSI\Documents\projet 5eme\investflow-backend\routes\authRoutes.js:4:27)
+Failed to start server: C:\Users\MSI\Documents\projet 5eme\investflow-backend\middleware\authMiddleware.js:31
+        console.error('Erreur lors de la récupération de l'utilisateur:', err);
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+SyntaxError: missing ) after argument list
+    at wrapSafe (node:internal/modules/cjs/loader:1486:18)
+    at Module._compile (node:internal/modules/cjs/loader:1528:20)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Module.require (node:internal/modules/cjs/loader:1311:12)
+    at require (node:internal/modules/helpers:136:16)
+    at Object.<anonymous> (C:\Users\MSI\Documents\projet 5eme\investflow-backend\routes\authRoutes.js:4:27)
+Failed to start server: C:\Users\MSI\Documents\projet 5eme\investflow-backend\middleware\authMiddleware.js:31
+        console.error('Erreur lors de la récupération de l'utilisateur:', err);
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+SyntaxError: missing ) after argument list
+    at wrapSafe (node:internal/modules/cjs/loader:1486:18)
+    at Module._compile (node:internal/modules/cjs/loader:1528:20)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Module.require (node:internal/modules/cjs/loader:1311:12)
+    at require (node:internal/modules/helpers:136:16)
+    at Object.<anonymous> (C:\Users\MSI\Documents\projet 5eme\investflow-backend\routes\authRoutes.js:4:27)
+Failed to start server: C:\Users\MSI\Documents\projet 5eme\investflow-backend\middleware\authMiddleware.js:31
+        console.error('Erreur lors de la récupération de l'utilisateur:', err);
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+SyntaxError: missing ) after argument list
+    at wrapSafe (node:internal/modules/cjs/loader:1486:18)
+    at Module._compile (node:internal/modules/cjs/loader:1528:20)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Module.require (node:internal/modules/cjs/loader:1311:12)
+    at require (node:internal/modules/helpers:136:16)
+    at Object.<anonymous> (C:\Users\MSI\Documents\projet 5eme\investflow-backend\routes\authRoutes.js:4:27)
+Failed to start server: C:\Users\MSI\Documents\projet 5eme\investflow-backend\middleware\authMiddleware.js:31
+        console.error('Erreur lors de la récupération de l'utilisateur:', err);
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+SyntaxError: missing ) after argument list
+    at wrapSafe (node:internal/modules/cjs/loader:1486:18)
+    at Module._compile (node:internal/modules/cjs/loader:1528:20)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Module.require (node:internal/modules/cjs/loader:1311:12)
+    at require (node:internal/modules/helpers:136:16)
+    at Object.<anonymous> (C:\Users\MSI\Documents\projet 5eme\investflow-backend\routes\authRoutes.js:4:27)
+Failed to start server: C:\Users\MSI\Documents\projet 5eme\investflow-backend\middleware\authMiddleware.js:31
+        console.error('Erreur lors de la récupération de l'utilisateur:', err);
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+SyntaxError: missing ) after argument list
+    at wrapSafe (node:internal/modules/cjs/loader:1486:18)
+    at Module._compile (node:internal/modules/cjs/loader:1528:20)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Module.require (node:internal/modules/cjs/loader:1311:12)
+    at require (node:internal/modules/helpers:136:16)
+    at Object.<anonymous> (C:\Users\MSI\Documents\projet 5eme\investflow-backend\routes\authRoutes.js:4:27)
